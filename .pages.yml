@@ -1,0 +1,18 @@
+media:
+  input: assets
+  output: /assets
+content:
+  - name: site
+    label: Website text
+    type: file
+    path: content.json
+    fields:
+      - name: announcement
+        label: Announcement banner (leave empty to hide)
+        type: string
+      - name: instagram_followers
+        label: Instagram followers (e.g. 21K+)
+        type: string
+      - name: views
+        label: Views (e.g. 40M+)
+        type: string
